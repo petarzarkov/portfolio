@@ -5,7 +5,7 @@
   "pullRequests": 196,
   "reviews": 4,
   "issues": 21,
-  "currentStreak": 12,
+  "currentStreak": 0,
   "longestStreak": 25,
   "days": [
     {
@@ -1486,6 +1486,10 @@
     },
     {
       "date": "2026-12-04",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
       "count": 0
     }
   ]
