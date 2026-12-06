@@ -86,8 +86,8 @@
       "url": "https://dunx.win",
       "status": "live",
       "code": 200,
-      "ms": 132,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 107,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -133,15 +133,15 @@
     ],
     "license": null,
     "createdAt": "2022-03-22T12:56:31Z",
-    "pushedAt": "2026-12-05T07:11:25Z",
+    "pushedAt": "2026-12-06T06:58:56Z",
     "release": null,
     "npm": null,
     "embed": {
       "url": "https://petarzarkov.github.io/petarzarkov/",
       "status": "live",
       "code": 200,
-      "ms": 247,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 60,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -187,15 +187,15 @@
     ],
     "license": "MIT",
     "createdAt": "2022-03-09T11:22:27Z",
-    "pushedAt": "2026-12-04T05:56:36Z",
+    "pushedAt": "2026-12-05T14:20:41Z",
     "release": null,
     "npm": null,
     "embed": {
       "url": "https://petarzarkov.com",
       "status": "live",
       "code": 200,
-      "ms": 119,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 106,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -254,8 +254,8 @@
       "url": "https://petarzarkov.github.io/arkv/",
       "status": "live",
       "code": 200,
-      "ms": 249,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 55,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -314,8 +314,8 @@
       "url": "https://petarzarkov.github.io/dunx/",
       "status": "live",
       "code": 200,
-      "ms": 254,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 59,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -693,8 +693,8 @@
       "url": "https://petarzarkov.github.io/rust-beats/",
       "status": "live",
       "code": 200,
-      "ms": 253,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 55,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -801,8 +801,8 @@
       "url": "https://petarzarkov.github.io/wave-sim/",
       "status": "live",
       "code": 200,
-      "ms": 246,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 62,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -980,8 +980,8 @@
       "url": "https://petarzarkov.github.io/iana-timezones/",
       "status": "live",
       "code": 200,
-      "ms": 256,
-      "checkedAt": "2026-12-05T14:20:39.542Z"
+      "ms": 54,
+      "checkedAt": "2026-12-06T14:24:37.319Z"
     },
     "retiredAt": null,
     "retiredNote": null,
