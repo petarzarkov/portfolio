@@ -1,7 +1,7 @@
 {
-  "totalContributions": 5271,
-  "commits": 4705,
-  "restricted": 319,
+  "totalContributions": 5230,
+  "commits": 4695,
+  "restricted": 288,
   "pullRequests": 196,
   "reviews": 4,
   "issues": 21,
@@ -1466,6 +1466,10 @@
     },
     {
       "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
       "count": 0
     }
   ]
