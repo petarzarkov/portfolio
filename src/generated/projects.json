@@ -86,8 +86,8 @@
       "url": "https://dunx.win",
       "status": "live",
       "code": 200,
-      "ms": 425,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 234,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -109,31 +109,31 @@
       {
         "name": "TypeScript",
         "bytes": 95511,
-        "share": 0.9232219150540337,
+        "share": 0.9232129911555749,
         "color": "#3178c6"
       },
       {
         "name": "HTML",
-        "bytes": 5020,
-        "share": 0.0485239816730141,
+        "bytes": 5021,
+        "share": 0.048533178676719343,
         "color": "#e34c26"
       },
       {
         "name": "JavaScript",
         "bytes": 2047,
-        "share": 0.019786571809693197,
+        "share": 0.019786380551930792,
         "color": "#f1e05a"
       },
       {
         "name": "Shell",
         "bytes": 876,
-        "share": 0.008467531463259032,
+        "share": 0.008467449615774975,
         "color": "#89e051"
       }
     ],
     "license": null,
     "createdAt": "2022-03-22T12:56:31Z",
-    "pushedAt": "2026-12-07T07:34:54Z",
+    "pushedAt": "2026-12-08T10:39:20Z",
     "release": null,
     "npm": null,
     "embed": {
@@ -141,7 +141,7 @@
       "status": "live",
       "code": 200,
       "ms": 76,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -187,15 +187,15 @@
     ],
     "license": "MIT",
     "createdAt": "2022-03-09T11:22:27Z",
-    "pushedAt": "2026-12-06T14:24:42Z",
+    "pushedAt": "2026-12-07T16:58:32Z",
     "release": null,
     "npm": null,
     "embed": {
       "url": "https://petarzarkov.com",
       "status": "live",
       "code": 200,
-      "ms": 317,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 247,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -254,8 +254,8 @@
       "url": "https://petarzarkov.github.io/arkv/",
       "status": "live",
       "code": 200,
-      "ms": 82,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 89,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -314,8 +314,8 @@
       "url": "https://petarzarkov.github.io/dunx/",
       "status": "live",
       "code": 200,
-      "ms": 73,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 175,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -693,8 +693,8 @@
       "url": "https://petarzarkov.github.io/rust-beats/",
       "status": "live",
       "code": 200,
-      "ms": 85,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 103,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -801,8 +801,8 @@
       "url": "https://petarzarkov.github.io/wave-sim/",
       "status": "live",
       "code": 200,
-      "ms": 72,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 94,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -980,8 +980,8 @@
       "url": "https://petarzarkov.github.io/iana-timezones/",
       "status": "live",
       "code": 200,
-      "ms": 145,
-      "checkedAt": "2026-12-07T16:58:29.560Z"
+      "ms": 108,
+      "checkedAt": "2026-12-08T16:42:17.494Z"
     },
     "retiredAt": null,
     "retiredNote": null,
