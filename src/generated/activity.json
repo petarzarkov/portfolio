@@ -1,11 +1,11 @@
 {
-  "totalContributions": 5705,
+  "totalContributions": 5684,
   "commits": 5170,
-  "restricted": 288,
+  "restricted": 267,
   "pullRequests": 196,
   "reviews": 4,
   "issues": 21,
-  "currentStreak": 7,
+  "currentStreak": 0,
   "longestStreak": 25,
   "days": [
     {
@@ -1467,6 +1467,14 @@
     {
       "date": "2026-12-13",
       "count": 28
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
     }
   ]
 }
