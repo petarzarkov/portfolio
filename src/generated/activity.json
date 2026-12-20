@@ -1,41 +1,13 @@
 {
-  "totalContributions": 6170,
-  "commits": 5655,
+  "totalContributions": 6269,
+  "commits": 5754,
   "restricted": 267,
   "pullRequests": 197,
   "reviews": 4,
   "issues": 21,
-  "currentStreak": 13,
-  "longestStreak": 25,
+  "currentStreak": 14,
+  "longestStreak": 22,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 2
-    },
-    {
-      "date": "2025-12-16",
-      "count": 11
-    },
-    {
-      "date": "2025-12-17",
-      "count": 11
-    },
-    {
-      "date": "2025-12-18",
-      "count": 4
-    },
-    {
-      "date": "2025-12-19",
-      "count": 12
-    },
-    {
-      "date": "2025-12-20",
-      "count": 1
-    },
     {
       "date": "2025-12-21",
       "count": 5
@@ -1490,7 +1462,11 @@
     },
     {
       "date": "2026-12-19",
-      "count": 47
+      "count": 144
+    },
+    {
+      "date": "2026-12-20",
+      "count": 2
     }
   ]
 }
