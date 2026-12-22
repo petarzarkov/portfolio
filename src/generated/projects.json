@@ -86,8 +86,68 @@
       "url": "https://dunx.win",
       "status": "live",
       "code": 200,
-      "ms": 111,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 141,
+      "checkedAt": "2026-12-22T12:41:06.357Z"
+    },
+    "retiredAt": null,
+    "retiredNote": null,
+    "source": "github"
+  },
+  {
+    "slug": "arkv",
+    "title": "arkv",
+    "headline": null,
+    "description": "Bun monorepo of zero-dependency TypeScript packages: structured logging with async context, the fastest pseudo-RNG in Node and the browser, ANSI colors, IANA timezone data, and a node_modules cost treemap.",
+    "tier": "active",
+    "pin": null,
+    "repo": "https://github.com/petarzarkov/arkv",
+    "homepage": "https://petarzarkov.github.io/arkv/",
+    "stars": 2,
+    "forks": 1,
+    "topics": [],
+    "languages": [
+      {
+        "name": "TypeScript",
+        "bytes": 825660,
+        "share": 0.9813653965469288,
+        "color": "#3178c6"
+      },
+      {
+        "name": "Rust",
+        "bytes": 11358,
+        "share": 0.013499925119274298,
+        "color": "#dea584"
+      },
+      {
+        "name": "HTML",
+        "bytes": 1994,
+        "share": 0.002370034397590505,
+        "color": "#e34c26"
+      },
+      {
+        "name": "Shell",
+        "bytes": 1953,
+        "share": 0.00232130249673734,
+        "color": "#89e051"
+      },
+      {
+        "name": "CSS",
+        "bytes": 373,
+        "share": 0.00044334143946903623,
+        "color": "#663399"
+      }
+    ],
+    "license": "MIT",
+    "createdAt": "2026-02-18T07:19:32Z",
+    "pushedAt": "2026-12-22T06:38:30Z",
+    "release": null,
+    "npm": null,
+    "embed": {
+      "url": "https://petarzarkov.github.io/arkv/",
+      "status": "live",
+      "code": 200,
+      "ms": 141,
+      "checkedAt": "2026-12-22T12:41:06.356Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -133,15 +193,15 @@
     ],
     "license": null,
     "createdAt": "2022-03-22T12:56:31Z",
-    "pushedAt": "2026-12-21T05:00:50Z",
+    "pushedAt": "2026-12-22T06:19:51Z",
     "release": null,
     "npm": null,
     "embed": {
       "url": "https://petarzarkov.github.io/petarzarkov/",
       "status": "live",
       "code": 200,
-      "ms": 242,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 323,
+      "checkedAt": "2026-12-22T12:41:06.356Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -187,75 +247,15 @@
     ],
     "license": "MIT",
     "createdAt": "2022-03-09T11:22:27Z",
-    "pushedAt": "2026-12-20T10:49:22Z",
+    "pushedAt": "2026-12-21T12:57:45Z",
     "release": null,
     "npm": null,
     "embed": {
       "url": "https://petarzarkov.com",
       "status": "live",
       "code": 200,
-      "ms": 238,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
-    },
-    "retiredAt": null,
-    "retiredNote": null,
-    "source": "github"
-  },
-  {
-    "slug": "arkv",
-    "title": "arkv",
-    "headline": null,
-    "description": "Bun monorepo of zero-dependency TypeScript packages: structured logging with async context, the fastest pseudo-RNG in Node and the browser, ANSI colors, IANA timezone data, and a node_modules cost treemap.",
-    "tier": "active",
-    "pin": null,
-    "repo": "https://github.com/petarzarkov/arkv",
-    "homepage": "https://petarzarkov.github.io/arkv/",
-    "stars": 2,
-    "forks": 1,
-    "topics": [],
-    "languages": [
-      {
-        "name": "TypeScript",
-        "bytes": 825550,
-        "share": 0.9812929698272174,
-        "color": "#3178c6"
-      },
-      {
-        "name": "Rust",
-        "bytes": 11358,
-        "share": 0.013500727455996044,
-        "color": "#dea584"
-      },
-      {
-        "name": "HTML",
-        "bytes": 2054,
-        "share": 0.002441494470383507,
-        "color": "#e34c26"
-      },
-      {
-        "name": "Shell",
-        "bytes": 1953,
-        "share": 0.0023214404579644547,
-        "color": "#89e051"
-      },
-      {
-        "name": "CSS",
-        "bytes": 373,
-        "share": 0.00044336778843867975,
-        "color": "#663399"
-      }
-    ],
-    "license": "MIT",
-    "createdAt": "2026-02-18T07:19:32Z",
-    "pushedAt": "2026-10-29T05:28:03Z",
-    "release": null,
-    "npm": null,
-    "embed": {
-      "url": "https://petarzarkov.github.io/arkv/",
-      "status": "live",
-      "code": 200,
-      "ms": 132,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 261,
+      "checkedAt": "2026-12-22T12:41:06.356Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -314,8 +314,8 @@
       "url": "https://petarzarkov.github.io/dunx/",
       "status": "live",
       "code": 200,
-      "ms": 123,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 325,
+      "checkedAt": "2026-12-22T12:41:06.357Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -693,8 +693,8 @@
       "url": "https://petarzarkov.github.io/rust-beats/",
       "status": "live",
       "code": 200,
-      "ms": 138,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 146,
+      "checkedAt": "2026-12-22T12:41:06.357Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -801,8 +801,8 @@
       "url": "https://petarzarkov.github.io/wave-sim/",
       "status": "live",
       "code": 200,
-      "ms": 121,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 126,
+      "checkedAt": "2026-12-22T12:41:06.357Z"
     },
     "retiredAt": null,
     "retiredNote": null,
@@ -980,8 +980,8 @@
       "url": "https://petarzarkov.github.io/iana-timezones/",
       "status": "live",
       "code": 200,
-      "ms": 126,
-      "checkedAt": "2026-12-21T12:57:42.826Z"
+      "ms": 354,
+      "checkedAt": "2026-12-22T12:41:06.357Z"
     },
     "retiredAt": null,
     "retiredNote": null,
