@@ -2,68 +2,68 @@
   "top": [
     {
       "name": "TypeScript",
-      "bytes": 64891236,
-      "share": 0.4169234090241684,
+      "bytes": 64991068,
+      "share": 0.4111290078726211,
       "color": "#3178c6",
       "repos": 103
     },
     {
       "name": "C#",
-      "bytes": 39274044,
-      "share": 0.2523340487865755,
+      "bytes": 40647396,
+      "share": 0.2571326199791877,
       "color": "#7355dd",
       "repos": 20
     },
     {
       "name": "Python",
-      "bytes": 22360623,
-      "share": 0.143666044041205,
+      "bytes": 23275132,
+      "share": 0.14723687764700671,
       "color": "#3572A5",
       "repos": 12
     },
     {
       "name": "Gherkin",
       "bytes": 9612544,
-      "share": 0.061760183052682424,
+      "share": 0.06080828949990353,
       "color": "#5B2063",
       "repos": 10
     },
     {
       "name": "JavaScript",
       "bytes": 8108389,
-      "share": 0.05209605166981359,
+      "share": 0.05129310884713072,
       "color": "#f1e05a",
       "repos": 101
     },
     {
       "name": "PLpgSQL",
       "bytes": 4016748,
-      "share": 0.025807433677962465,
+      "share": 0.02540967045062769,
       "color": "#336790",
       "repos": 4
     },
     {
       "name": "HTML",
-      "bytes": 2780987,
-      "share": 0.017867722237435806,
+      "bytes": 2780889,
+      "share": 0.01759171176528266,
       "color": "#e34c26",
       "repos": 59
     },
     {
       "name": "HCL",
       "bytes": 1730441,
-      "share": 0.011118009230633101,
+      "share": 0.010946650261419097,
       "color": "#844FBA",
       "repos": 8
     },
     {
       "name": "Other",
-      "bytes": 2868050,
-      "share": 0.018427098279523695,
+      "bytes": 2916893,
+      "share": 0.01845206367682084,
       "color": "#64748b",
       "repos": 123
     }
   ],
-  "totalBytes": 155643062,
+  "totalBytes": 158079500,
   "repoCount": 156
 }
